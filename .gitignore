@@ -1,0 +1,6 @@
+icalc
+icalc.tab.c
+icalc.tab.h
+lex.yy.c
+*.o
+.DS_Store

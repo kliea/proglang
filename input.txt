@@ -1,0 +1,30 @@
+imprimi("Bienvenido na iCalc Chabacano!")
+
+a = 10
+b = 3
+imprimi("a + b =", a + b)
+imprimi("a % b =", a % b)
+
+si a > b { imprimi("mas grande el a") } sino { imprimi("mas grande el b") }
+
+n = 0
+si n > 0 { imprimi("positivo") } sino si n == 0 { imprimi("cero") } sino { imprimi("negativo") }
+
+para (i = 1; i <= 5; i++) { imprimi("i =", i) }
+
+c = 3
+mientras c > 0 {
+  imprimi("cuenta", c)
+  c--
+}
+
+s = 0
+para (i = 1; i <= 10; i++) {
+  s += i
+  si i % 2 == 0 { imprimi("par", i) }
+}
+imprimi("suma de 1 hasta 10 =", s)
+
+f = 1
+para (i = 1; i <= 5; i++) { f *= i }
+imprimi("5! =", f)

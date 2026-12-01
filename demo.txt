@@ -1,0 +1,18 @@
+2+3
+a=5
+a+=2
+imprimi("hola", a, a*2)
+si a > 5 { imprimi("grande") } sino { imprimi("pequeno") }
+n = 0
+si n > 0 { imprimi("positivo") } sino si n == 0 { imprimi("cero") } sino { imprimi("negativo") }
+para (i = 1; i <= 3; i++) { imprimi("i =", i) }
+c = 3
+mientras c > 0 {
+  imprimi("cuenta", c)
+  c--
+}
+s = 0; 
+para (i = 1; i <= 4; i += 1) { s += i; si i % 2 == 0 { imprimi("par", i) } }
+imprimi("suma", s)
+
+max(3,9)
